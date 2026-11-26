@@ -1,0 +1,70 @@
+
+<header class="navbar">
+
+  <!-- Logo -->
+  <a routerLink="/" class="logo" (click)="navigateToTop()">
+    JH<span>.</span>
+  </a>
+
+  <!-- Navigation Links -->
+  <nav class="nav-links">
+
+    <a routerLink="/"
+       routerLinkActive="active"
+       [routerLinkActiveOptions]="{ exact: true }"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-house"></i>
+      Home
+    </a>
+
+    <a routerLink="/about" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-user"></i>
+      About
+    </a>
+
+    <a routerLink="/skills" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-code"></i>
+      Skills
+    </a>
+
+    <a routerLink="/experience" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-briefcase"></i>
+      Experience
+    </a>
+
+    <a routerLink="/projects" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-folder-open"></i>
+      Projects
+    </a>
+
+    <a routerLink="/research" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-microscope"></i>
+      Research
+    </a>
+
+    <a routerLink="/certifications" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-certificate"></i>
+      Certificates
+    </a>
+
+    <a routerLink="/hobbies" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-heart"></i>
+      Hobbies
+    </a>
+
+    <a routerLink="/contact" routerLinkActive="active"
+       (click)="navigateToTop()">
+      <i class="fa-solid fa-envelope"></i>
+      Contact
+    </a>
+
+  </nav>
+
+</header>

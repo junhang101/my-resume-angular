@@ -1,0 +1,318 @@
+
+<!-- Contact Hero -->
+<section class="contact-hero reveal">
+
+  <p class="welcome">LET'S CONNECT</p>
+
+  <h1>Get In <span>Touch</span></h1>
+
+  <p>
+    Feel free to contact me for professional opportunities,
+    collaboration, academic discussions or any enquiries.
+    I would be happy to hear from you.
+  </p>
+
+</section>
+
+<!-- Contact Information -->
+<section class="contact-section reveal">
+
+  <h2>Contact <span>Information</span></h2>
+
+  <p class="contact-description">
+    You can reach me through the following platforms.
+  </p>
+
+  <div class="contact-container">
+
+    <!-- Email -->
+    <div class="contact-card">
+      <div class="contact-icon">
+        <i class="fa-solid fa-envelope"></i>
+      </div>
+
+      <h3>Email</h3>
+
+      <p>
+        Feel free to send me an email for enquiries
+        or professional communication.
+      </p>
+
+      <p class="email-address" id="emailAddress">
+        junhangyap101@gmail.com
+      </p>
+
+      <div class="email-actions">
+
+        <a href="mailto:junhangyap101@gmail.com" class="contact-link">
+          Send Email
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button
+          type="button"
+          class="copy-email-button"
+          (click)="copyEmail()">
+          <i class="fa-solid fa-copy"></i>
+          <span>Copy Email</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- GitHub -->
+    <div class="contact-card">
+      <div class="contact-icon">
+        <i class="fa-brands fa-github"></i>
+      </div>
+
+      <h3>GitHub</h3>
+
+      <p>
+        Explore my programming projects,
+        development work and source code.
+      </p>
+
+      <a
+        href="https://github.com/junhang101"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-link">
+        Visit GitHub
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="contact-card">
+      <div class="contact-icon">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </div>
+
+      <h3>LinkedIn</h3>
+
+      <p>
+        Connect with me for professional networking
+        and career opportunities.
+      </p>
+
+      <a
+        href="https://www.linkedin.com/in/yap-jun-hang-873776410/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-link">
+        Visit LinkedIn
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+
+    <!-- Facebook -->
+    <div class="contact-card">
+      <div class="contact-icon">
+        <i class="fa-brands fa-facebook-f"></i>
+      </div>
+
+      <h3>Facebook</h3>
+
+      <p>
+        Connect with me and stay updated
+        through my Facebook profile.
+      </p>
+
+      <a
+        href="https://www.facebook.com/yapjunhang7709"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-link">
+        Visit Facebook
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+
+    <!-- Instagram -->
+    <div class="contact-card">
+      <div class="contact-icon">
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+
+      <h3>Instagram</h3>
+
+      <p>
+        Follow my Instagram profile
+        to see my personal updates and activities.
+      </p>
+
+      <a
+        href="https://www.instagram.com/junhang0110/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-link">
+        Visit Instagram
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+    </div>
+
+    <!-- Phone Number -->
+    <div class="contact-card">
+      <div class="contact-icon">
+        <i class="fa-solid fa-phone"></i>
+      </div>
+
+      <h3>Phone Number</h3>
+
+      <p>
+        Feel free to contact me directly
+        for enquiries or communication.
+      </p>
+
+      <p class="phone-number" id="phoneNumber">
+        +60 16-898 7709
+      </p>
+
+      <div class="email-actions">
+
+        <a href="tel:+60168987709" class="contact-link">
+          Call Me
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button
+          type="button"
+          class="copy-email-button"
+          (click)="copyPhone()">
+          <i class="fa-solid fa-copy"></i>
+          <span>Copy Number</span>
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Resume Section -->
+<div class="resume-section reveal">
+
+  <p class="contact-label">MY RESUME</p>
+
+  <h2>Interested in My Background?</h2>
+
+  <p>
+    Explore my resume to learn more about my education,
+    technical skills, projects and work experience.
+  </p>
+
+  <a
+    [routerLink]="['/view-resume']"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="view-certificate">
+    <i class="fa-solid fa-file-pdf"></i>
+    View My Resume
+    <span>
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </span>
+  </a>
+
+</div>
+
+<!-- Contact Form -->
+<section class="contact-section reveal">
+
+  <h2>Send Me a <span>Message</span></h2>
+
+  <p class="contact-description">
+    Have a question or an opportunity to discuss?
+    Leave me a message below.
+  </p>
+
+  <div class="contact-form-container">
+
+    <form
+      class="contact-form"
+      action="mailto:junhangyap101@gmail.com"
+      method="post"
+      enctype="text/plain">
+
+      <div class="form-group">
+
+        <label for="name">Your Name</label>
+
+        <input
+          type="text"
+          id="name"
+          name="Name"
+          placeholder="Enter your name"
+          required>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="email">Your Email</label>
+
+        <input
+          type="email"
+          id="email"
+          name="Email"
+          placeholder="Enter your email address"
+          required>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="subject">Subject</label>
+
+        <input
+          type="text"
+          id="subject"
+          name="Subject"
+          placeholder="Enter the subject"
+          required>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="message">Your Message</label>
+
+        <textarea
+          id="message"
+          name="Message"
+          rows="6"
+          placeholder="Write your message here..."
+          required></textarea>
+
+      </div>
+
+      <button type="submit" class="contact-submit">
+        Send Message
+        <span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </span>
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- Closing Message -->
+<section class="contact-closing reveal">
+
+  <div class="contact-closing-content">
+
+    <p class="welcome">THANK YOU FOR VISITING</p>
+
+    <h2>Let's Create Something <span>Meaningful</span></h2>
+
+    <p>
+      I look forward to connecting with people,
+      sharing ideas and exploring new opportunities
+      to learn and grow together.
+    </p>
+
+  </div>
+
+</section>

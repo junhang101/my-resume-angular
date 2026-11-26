@@ -1,0 +1,15 @@
+
+@if (certificateUrl) {
+  <div class="pdf-container">
+    <iframe
+      [src]="certificateUrl"
+      title="Certificate Viewer">
+    </iframe>
+  </div>
+} @else {
+  <div class="certificate-error">
+    <h2>Certificate not found.</h2>
+    <p>Please return to the Certifications page and select a valid certificate.</p>
+    <a routerLink="/certifications">Back to Certifications</a>
+  </div>
+}

@@ -33,7 +33,7 @@ export class ViewCertificate implements OnInit {
 
     if (certificate && this.allowedCertificates.includes(certificate)) {
       this.certificateUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
-        '/certificates/' + certificate,
+        'certificates/' + certificate,
       );
     }
   }
